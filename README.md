@@ -28,7 +28,7 @@ Before running the project, make sure you have the following installed:
 
    ```bash
    cd project-directory
-   ```
+   ```'''
 
 3. Download the `script.sql` file and place it in the project directory.
 
